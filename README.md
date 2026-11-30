@@ -36,6 +36,28 @@ More information can be found on our [website](https://www.openproject.org).
 - **Documentation**: Explore our [comprehensive documentation](https://www.openproject.org/docs/) to help you get up and running quickly.
 - **Training**: [Book one of our training or consulting offers](https://www.openproject.org/training-and-consulting/#training-signup) to get your team on board in no time.
 
+## Browser compatibility
+
+OpenProject is a modern web application that requires a current web browser with support for standard web technologies. The following browsers are officially supported:
+
+| Browser | Minimum Version | Notes |
+|---------|-----------------|-------|
+| **Firefox** | 101 | Firefox ESR (Extended Support Release) is fully supported |
+| **Chrome** | 109 | Covers all Chromium-based browsers including Brave, Vivaldi, and other Chromium variants |
+| **Edge** | 109 | Microsoft Edge (Chromium-based) versions 109 and above |
+| **Safari** | 16 | macOS and iOS platforms |
+
+**Firefox ESR Support**: Organizations using Firefox ESR are supported, as Firefox ESR versions align with or exceed the Firefox 101+ requirement. For example, Firefox ESR 128 and Firefox ESR 115 are both supported.
+
+**Unsupported Browsers**: Internet Explorer is not supported in any version. If you encounter warnings about unsupported browsers when accessing OpenProject, please upgrade to a supported browser version.
+
+**Known Browser Limitations**: While most historical browser-specific issues have been resolved, organizations should be aware that:
+- **Mobile Safari**: Some advanced features like WebAuthn may have platform-specific limitations
+- **Content Security Policy (CSP)**: OAuth and SSO authentication may require additional CSP configuration to include provider hosts
+- **S3 Storage**: When using S3-based file storage, ensure CORS headers are properly configured to prevent session issues
+
+For detailed system requirements including server hardware and database specifications, see the [system requirements documentation](docs/installation-and-operations/system-requirements/README.md).
+
 ## Report bugs
 
 You found a bug? Please [report it](https://www.openproject.org/docs/development/report-a-bug/) to our [OpenProject Community](https://community.openproject.org/projects/openproject). Thank you!
