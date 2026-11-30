@@ -26,7 +26,7 @@ OpenProject is trusted by organizations worldwide, including enterprises, public
 * [Meeting agendas and meeting minutes](https://www.openproject.org/collaboration-software-features/meeting-management/)
 * [Integrations: Nextcloud, XWiki, GitHub, GitLab, and more](https://www.openproject.org/integrations/)
 
-More information can be found on our [website](https://www.openproject.org).
+More information can be found on our [OpenProject website](https://www.openproject.org).
 
 ## Start now with OpenProject
 
